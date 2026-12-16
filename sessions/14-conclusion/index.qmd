@@ -1,26 +1,243 @@
 ---
 title: "14. Concluding session"
 subtitle: "17 December 2026"
+sidebar: false
+toc: false
+page-layout: article
+editor:
+  markdown:
+    wrap: 72
+bibliography: ../../references.bib
 ---
 
-Course synthesis and research-project wrap-up.
+::: session-lead
+**What have we learned about health inequalities—and how can we turn
+these insights into an empirical research paper?**
 
-## Session material
+In our final session, we reflect on the course, discuss the written
+research papers, and consider suggestions for future editions.
+:::
 
-This page is ready to be filled with the revised HS26 material.
+## 1. Course evaluation
 
-## Slides
+Your feedback helps improve the course for future students. Please
+complete the **course evaluation** before our discussion.
 
-Add the revised slide deck here.
+[**Complete the course evaluation (Microsoft
+Forms)**](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=3ZnXZFMqJkeCWJS92OT-Ne3CbyYHOH1Mj2DV8648CzRUOVZCTDlMU0s4MjZJS1c1RzNJWUVXM1pJTy4u){.btn
+.btn-primary target="_blank"}
 
-## Reading
+## 2. Looking back: What have we learned?
 
-Add the required reading here.
+Over the semester, we have examined how health is unequally distributed,
+why these inequalities emerge, and what policy can do about them.
 
-## Applied focus
+- **Patterns and measurement:** Inequalities differ across socioeconomic
+  groups, genders, migration backgrounds, countries and places. How we
+  measure them matters.
+- **Explanations:** Material, psychosocial and behavioural mechanisms
+  interact; health inequalities also accumulate across the life course.
+- **Perceptions and politics:** People disagree about the causes and
+  fairness of health inequalities, shaping support for policy responses.
+- **Policy:** Healthcare access matters, but reducing inequalities often
+  requires broader social and economic policies—and sustained political
+  commitment.
 
-Add the ESS/ISSP exercise, data, and code here.
+**Our field visits** brought these questions into practice. At
+**Tragwerk** and the **LUPS Drop-in**, we considered how low-threshold
+services can respond to immediate needs, and where wider housing,
+income, employment and health policies remain necessary.
 
-## Further material
+::: menti-prompt
+**LOOKING BACK \| One idea that stayed with you**
 
-Add short explanations, links, figures, and optional readings here.
+Which concept, finding, field visit or discussion changed how you think
+about health inequalities?
+:::
+
+## 3. Your empirical research paper
+
+### The topics you are exploring
+
+![](images/Topics_cloud.png){fig-align="center" width="90%"}
+
+Your projects examine inequalities in **self-rated health, depressive
+symptoms and healthcare access**, and the roles of **income, education,
+occupation, gender, migration, childhood disadvantage, social support
+and health behaviours**. Together, they illustrate different ways to
+study health inequalities: documenting gaps, testing explanations, and
+comparing groups or contexts.
+
+### A possible structure
+
+The required length is **2,500–3,000 words for individual papers** and
+**3,500–4,000 words for group papers**. The following is **one possible
+structure, not a fixed template**. Adapt the balance to your research
+question and empirical design.
+
+*Note: Abstract, references, tables, figures, and appendices do not
+count towards the word limit.*
+
+#### 1. Introduction · around 20%
+
+1.  **Problem.** What health inequality does the paper examine, and why
+    does it matter?
+
+2.  **Previous research.** What do existing studies tell us about this
+    inequality?
+
+3.  **Research gap.** What remains unresolved, and why does it matter?
+
+4.  **Theoretical argument.** Which mechanisms or contextual factors
+    might explain the expected relationships?
+
+5.  **Research question and hypotheses.** What specific question does
+    the study address? Derive hypotheses from the theoretical argument
+    (where appropriate).
+
+6.  **Approach and contribution.** What data and design does the study
+    use, and what does it add to existing research?
+
+*Note: For a short empirical paper, points 4 and 5 can form a single
+paragraph. The six elements represent logical steps, not necessarily six
+separate paragraphs.*
+
+#### 2. Data and methods · around 25%
+
+- **Data and sample:** Dataset, country or countries, survey years,
+  sample restrictions and number of observations.
+- **Measures:** Outcome, main explanatory variable, relevant covariates
+  and any mediator or moderator; explain important coding decisions.
+- **Analytical strategy:** Specify the statistical models, including
+  explanatory variables, controls, interactions and survey weights
+  (where appropriate). Explain how each model addresses the research
+  question and tests the hypotheses. A conceptual pathway diagram can
+  help clarify the expected relationships, particularly for mediation or
+  moderation analyses.
+
+#### 3. Results · around 25%
+
+- **Descriptive evidence:** Present the sample characteristics (often in
+  Table 1) and key patterns in the data, including relevant differences
+  between groups.
+- **Main findings:** Report interpretable estimates, including their
+  magnitude and uncertainty.
+- **Focused extension (if relevant):** Examine a mechanism, group
+  difference, country comparison or trend.
+- **Robustness checks (if applicable):** Assess whether the main
+  findings hold under alternative measures, model specifications or
+  sample restrictions.
+
+Use tables and figures selectively to communicate the most important
+findings. All additional material can be presented in the appendix.
+
+#### 4. Discussion · around 25%
+
+- **Answer the research question:** Summarise what your findings show,
+  including unexpected or uncertain results.
+- **Interpretation:** Compare with previous research and consider
+  explanations and substantive implications.
+- **Limitations:** Discuss the most consequential issues, e.g.
+  measurement, selection, reverse causality and causal interpretation.
+
+#### 5. Conclusion · around 5%
+
+State the main takeaway and why it matters. A separate conclusion is
+**optional**; it can be integrated into the discussion.
+
+### A final writing checklist
+
+- **One clear question:** Is the outcome, population and main comparison
+  explicit? What does the paper add to existing research?
+- **Theory and design align:** Do the hypotheses, measures and models
+  actually address the same question? Distinguish mediation (a pathway)
+  from moderation (differences in an association).
+- **Transparent analysis:** Report survey years, sample restrictions,
+  coding decisions, sample size, controls and weights where applicable.
+- **Interpretable results:** Present key estimates, uncertainty and
+  meaningful effect sizes—not just significance levels. Explain what
+  tables and figures show.
+- **Proportionate claims:** Distinguish an observed association from a
+  causal effect. A small or statistically uncertain finding can still be
+  informative.
+- **A focused discussion:** Answer the original question, compare your
+  findings with previous studies and discuss the most consequential
+  limitations.
+
+::: callout-tip
+### Different questions need different papers
+
+A paper documenting an understudied health gap can be valuable in its
+own right. Others may examine **mediation**, **moderation**, **change
+over time**, or **differences between countries**. You do **not** need
+to include all these approaches in one 3,500-word paper.
+:::
+
+### Remaining questions?
+
+This is our opportunity to clarify open questions about the papers,
+including the following:
+
+- Research question, contribution and theoretical expectations;
+- ESS weighting, sample selection, measurement and model specification;
+- Interactions versus mediation, interpretation of coefficients and
+  robustness checks;
+- Tables, figures, structure, word limit and referencing.
+
+**What is the one question you would most like to resolve before
+submitting your paper?**
+
+## 4. Discussion: Improving the course
+
+Following the anonymous evaluation, let us discuss what worked and what
+could change in future editions.
+
+- Which topics or readings were most useful? What was missing or could
+  receive less time?
+- How useful were the **field visits**, empirical exercises and student
+  presentations? What could be organised differently?
+- Did the course provide sufficient preparation for the **empirical
+  research paper**? Would additional guidance on theory, methods,
+  writing or feedback have helped?
+- What **one change** would most improve the course for next year's
+  students?
+
+## 5. Outlook
+
+#### **Health and Social Policy** · Spring semester 2027  
+
+*Mondays, 10:15–11:50 and 12:30–13:50*
+
+The course builds on our discussions of health inequalities and examines:
+
+- **Comparative policy:** How health and social policy systems differ across countries.
+- **Politics and policymaking:** Political parties, interest groups, public opinion, institutions and policy processes.
+- **Current challenges:** Sustainability, health workforce shortages, political polarisation, integrated care and other policy debates.
+
+
+**Federal Palace and Parliament visit:** 22th April 2027 (Sondersession 2027, 16:30-19:00, Bern).
+
+#### MSc thesis supervision
+
+#### Term paper supervision
+
+## Thank you!
+
+:::: {.columns}
+
+::: {.column width="45%"}
+![](images/clipboard-2445308976.png){width="100%"}
+:::
+
+::: {.column width="55%"}
+![](images/clipboard-86815902.png){width="100%"}
+:::
+
+::::
+
+Thank you for your preparation, presentations, questions and
+contributions throughout the semester. I hope the course has given you
+both a better understanding of health inequalities and the tools to
+study them critically.
+
+**Best wishes for your research papers and the end of the semester!**
